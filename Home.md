@@ -1,5 +1,5 @@
 Welcome to the scryingstatues wiki!
 
 # Table of Contents
-- Statues
-- Scrying
+- [Statues](https://github.com/falOn-Dev/scryingstatues/wiki/Statues)
+- [Scrying](https://github.com/falOn-Dev/scryingstatues/wiki/Scrying)
